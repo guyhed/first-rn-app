@@ -143,6 +143,7 @@ const styles = StyleSheet.create({
     color: '#fff',
     fontSize: 16,
     fontWeight: 'bold',
+    top: -2,
   },
   checkboxLabel: {
     fontSize: 16,
